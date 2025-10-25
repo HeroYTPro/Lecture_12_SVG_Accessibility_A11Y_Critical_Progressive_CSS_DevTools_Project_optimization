@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="uk">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>SVG: квадрат, прямокутник, коло, еліпс + анімація</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <svg viewBox="0 0 860 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Чотири фігури: квадрат, прямокутник, коло, еліпс. Коло анімоване">
+            // Квадрат
+            <rect class="sq" x="30" y="30" width="120" height="120" rx="4" ry="4" />
+
+            // Прямокутник
+            <rect class="rect" x="190" y="30" width="220" height="120" rx="8" ry="8" />
+
+            // Коло з анімацією
+            <circle class="circ animate-circle" cx="520" cy="90" r="60" />
+
+            // Еліпс
+            <ellipse class="ell" cx="730" cy="90" rx="85" ry="55" />
+            
+            // Підписи
+            <text x="90"  y="170" class="caption" text-anchor="middle">Квадрат (stroke-width: 5px)</text>
+            <text x="300" y="170" class="caption" text-anchor="middle">Прямокутник (stroke-width: 7px)</text>
+            <text x="520" y="170" class="caption" text-anchor="middle">Коло — анімація (stroke-width: 4px)</text>
+            <text x="730" y="170" class="caption" text-anchor="middle">Еліпс (stroke-width: 6px)</text>
+        </svg>
+    </body>
+</html>

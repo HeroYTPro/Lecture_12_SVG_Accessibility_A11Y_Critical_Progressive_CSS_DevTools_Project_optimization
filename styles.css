@@ -1,0 +1,42 @@
+body {
+font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+display:flex;
+justify-content:center;
+padding:24px;
+background:#f3f4f6;
+}
+
+svg {
+width: 860px;
+height: 220px;
+background: #ffffff;
+border-radius: 8px;
+box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+
+.sq { stroke:#2b6cb0; stroke-width:5; fill:#dbeafe; }      /* квадрат */
+.rect{ stroke:#b83280; stroke-width:7; fill:#ffe6f0; }     /* прямокутник */
+.circ{ stroke:#0a8754; stroke-width:4; fill:#dff7ea; }     /* коло */
+.ell { stroke:#ff8c00; stroke-width:6; fill:#fff4e6; }     /* еліпс */
+
+/* Анімація для кола*/
+.animate-circle {
+animation: colorShift 3s ease-in-out infinite alternate;
+vector-effect: non-scaling-stroke;
+}
+
+@keyframes colorShift {
+from {
+    stroke: #0a8754;
+    fill: #dff7ea;
+}
+to {
+    stroke: #ff4757;
+    fill: #ffe3e6;
+}
+}
+
+.caption {
+font-size:12px;
+fill:#6b7280;
+}
